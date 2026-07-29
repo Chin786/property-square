@@ -1,6 +1,6 @@
 import Image from 'next/image'
 import Link from 'next/link'
-import { MapPin, IndianRupee, Home as HomeIcon, ShieldCheck, Users, CalendarCheck, Search, ChevronDown } from 'lucide-react'
+import { MapPin, IndianRupee, Home as HomeIcon, ShieldCheck, Users, CalendarCheck, ChevronDown } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 
 const WhatsAppIcon = ({ className }: { className?: string }) => (
@@ -188,7 +188,7 @@ export default function Home() {
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-12">
             <h2 className="text-3xl font-serif font-bold text-foreground mb-3">Explore Top Localities</h2>
-            <p className="text-muted-foreground max-w-2xl mx-auto">Discover properties in Indore's most sought-after neighborhoods.</p>
+            <p className="text-muted-foreground max-w-2xl mx-auto">Discover properties in Indore&apos;s most sought-after neighborhoods.</p>
           </div>
           
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">

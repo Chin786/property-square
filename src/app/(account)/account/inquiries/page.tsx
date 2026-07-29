@@ -1,6 +1,5 @@
-import Image from 'next/image'
 import Link from 'next/link'
-import { MapPin, MessageSquare, Phone, Building2, Clock, CheckCircle2 } from 'lucide-react'
+import { MapPin, MessageSquare, Building2, Clock } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import { createClient } from '@/lib/supabase/server'
 
@@ -105,7 +104,7 @@ export default async function UserInquiriesPage() {
 
                 <div className="bg-muted/20 p-4 rounded-xl border border-border text-sm">
                   <span className="text-xs text-muted-foreground block font-semibold mb-1">Your Message:</span>
-                  <p className="text-foreground italic font-medium">"{item.message}"</p>
+                  <p className="text-foreground italic font-medium">&quot;{item.message}&quot;</p>
                 </div>
               </div>
 

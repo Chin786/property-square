@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import { ShieldCheck, ShieldAlert, CheckCircle2, XCircle, Eye } from 'lucide-react'
+import { ShieldCheck, ShieldAlert } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import { createClient } from '@/lib/supabase/server'
 
@@ -60,7 +60,7 @@ export default async function AdminReportedPage() {
                   <span className="text-xs text-muted-foreground">{item.created_at}</span>
                 </div>
                 <h3 className="font-bold text-lg text-foreground">{item.property_title || item.properties?.title}</h3>
-                <p className="text-xs text-muted-foreground"><strong>Reason:</strong> "{item.reason}"</p>
+                <p className="text-xs text-muted-foreground"><strong>Reason:</strong> &quot;{item.reason}&quot;</p>
               </div>
 
               <div className="flex lg:flex-col items-center justify-center gap-2 shrink-0">

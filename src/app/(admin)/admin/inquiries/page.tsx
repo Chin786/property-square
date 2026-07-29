@@ -3,15 +3,8 @@ import {
   ShieldCheck, 
   MessageSquare, 
   Phone, 
-  Mail, 
-  MapPin, 
-  Building2, 
-  Search, 
-  UserCheck,
-  Calendar,
-  Filter
+  MapPin
 } from 'lucide-react'
-import { Button } from '@/components/ui/button'
 import { createClient } from '@/lib/supabase/server'
 
 const WhatsAppIcon = ({ className }: { className?: string }) => (
@@ -149,7 +142,7 @@ export default async function AdminInquiriesPage() {
 
                 {lead.message && (
                   <p className="text-sm text-muted-foreground italic bg-card p-3 rounded-lg border border-border">
-                    "{lead.message}"
+                    &quot;{lead.message}&quot;
                   </p>
                 )}
               </div>

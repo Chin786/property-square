@@ -2,16 +2,12 @@ import Link from 'next/link'
 import { 
   Building2, 
   Users, 
-  ShieldCheck, 
-  MapPin, 
   Search, 
   Plus, 
-  PhoneCall, 
   Sparkles, 
   CheckCircle2, 
   Lock, 
-  Award,
-  ArrowRight
+  Award
 } from 'lucide-react'
 import Header from '@/components/layout/header'
 import Footer from '@/components/layout/footer'
@@ -134,7 +130,7 @@ export default function AboutPage() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <div>
               <h2 className="text-3xl lg:text-4xl font-serif font-bold text-foreground mb-6 leading-tight">
-                Why Property Square is Indore's Trusted Portal
+                Why Property Square is Indore&apos;s Trusted Portal
               </h2>
               <div className="space-y-4 text-sm text-muted-foreground">
                 <div className="flex items-start gap-3">

@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import { MapPin, Search, Building2, ShieldCheck, Briefcase } from 'lucide-react'
+import { Search, Briefcase } from 'lucide-react'
 import Header from '@/components/layout/header'
 import Footer from '@/components/layout/footer'
 import PropertyCard, { PropertyCardData } from '@/components/ui/property-card'
@@ -20,8 +20,6 @@ export default async function CommercialPage({
 }) {
   const params = await searchParams
   const locality = (params.locality as string) || ''
-  const category = (params.category as string) || ''
-  const purpose = (params.purpose as string) || 'rent'
 
   const supabase = await createClient()
 
@@ -178,7 +176,7 @@ export default async function CommercialPage({
               Commercial Office & Retail Spaces in Indore
             </h1>
             <p className="text-[#A0A8A2] text-base lg:text-lg max-w-xl leading-relaxed mb-6">
-              Find prime corporate offices, showrooms, co-working spaces, and warehouses in Indore's top business hubs.
+              Find prime corporate offices, showrooms, co-working spaces, and warehouses in Indore&apos;s top business hubs.
             </p>
           </div>
 
