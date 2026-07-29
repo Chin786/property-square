@@ -36,12 +36,13 @@ export default function Footer() {
 
           {/* Column 1: Quick Links */}
           <div>
-            <h3 className="font-serif font-bold text-lg text-[#F5F0E7] mb-4">Properties</h3>
+            <h3 className="font-serif font-bold text-lg text-[#F5F0E7] mb-4">Navigation</h3>
             <ul className="space-y-2.5 text-sm text-[#A0A8A2]">
               <li><Link href="/search?purpose=sale" className="hover:text-white transition-colors">Properties for Sale</Link></li>
-              <li><Link href="/search?purpose=rent" className="hover:text-white transition-colors">Properties for Rent</Link></li>
-              <li><Link href="/search?category=commercial" className="hover:text-white transition-colors">Commercial Spaces</Link></li>
-              <li><Link href="/search?category=plot" className="hover:text-white transition-colors">Plots & Land</Link></li>
+              <li><Link href="/rent" className="hover:text-white transition-colors">Properties for Rent</Link></li>
+              <li><Link href="/commercial" className="hover:text-white transition-colors">Commercial Spaces</Link></li>
+              <li><Link href="/projects" className="hover:text-white transition-colors">New Projects</Link></li>
+              <li><Link href="/about" className="hover:text-white transition-colors">About Us</Link></li>
               <li><Link href="/account/post-property" className="hover:text-white transition-colors">Post Property Free</Link></li>
             </ul>
           </div>

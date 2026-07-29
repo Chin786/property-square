@@ -9,6 +9,7 @@ const WhatsAppIcon = ({ className }: { className?: string }) => (
   </svg>
 )
 
+import Header from '@/components/layout/header'
 import Footer from '@/components/layout/footer'
 
 export default function Home() {
@@ -43,23 +44,7 @@ export default function Home() {
         {/* Foreground Content */}
         <div className="relative z-20 flex-1 flex flex-col h-full w-full">
           {/* Header */}
-          <header className="flex items-center justify-between px-6 py-6 w-full max-w-[1400px] mx-auto">
-            <h1 className="font-serif text-[26px] font-bold text-primary">
-              Property Square <span className="text-foreground">Indore</span>
-            </h1>
-            
-            <nav className="hidden lg:flex items-center gap-8 text-foreground font-medium text-[15px]">
-              <Link href="/buy" className="hover:text-primary transition-colors">Buy</Link>
-              <Link href="/rent" className="hover:text-primary transition-colors">Rent</Link>
-              <Link href="/commercial" className="hover:text-primary transition-colors">Commercial</Link>
-              <Link href="/projects" className="hover:text-primary transition-colors">Projects</Link>
-              <Link href="/about" className="hover:text-primary transition-colors">About</Link>
-              <Button variant="outline" className="rounded-full border-primary text-primary hover:bg-primary/5 hover:text-primary px-6 h-10 border-2 bg-transparent">
-                <WhatsAppIcon className="w-5 h-5 mr-2" />
-                WhatsApp
-              </Button>
-            </nav>
-          </header>
+          <Header />
 
           {/* Hero Content */}
           <main className="flex-1 flex flex-col justify-center px-6 lg:px-12 max-w-[1400px] mx-auto w-full -mt-10">

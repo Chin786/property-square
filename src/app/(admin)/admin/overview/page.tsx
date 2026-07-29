@@ -72,11 +72,51 @@ export default async function AdminOverviewPage() {
             </Link>
 
             <Link 
+              href="/admin/rental" 
+              className="flex items-center gap-3 px-4 py-3 rounded-lg text-foreground hover:bg-muted/50 font-medium text-sm transition-colors"
+            >
+              <Building2 className="w-5 h-5 text-muted-foreground" />
+              Rental Inventory
+            </Link>
+
+            <Link 
+              href="/admin/commercial" 
+              className="flex items-center gap-3 px-4 py-3 rounded-lg text-foreground hover:bg-muted/50 font-medium text-sm transition-colors"
+            >
+              <Building2 className="w-5 h-5 text-muted-foreground" />
+              Commercial Inventory
+            </Link>
+
+            <Link 
+              href="/admin/projects" 
+              className="flex items-center gap-3 px-4 py-3 rounded-lg text-foreground hover:bg-muted/50 font-medium text-sm transition-colors"
+            >
+              <Building2 className="w-5 h-5 text-muted-foreground" />
+              Projects & Units
+            </Link>
+
+            <Link 
+              href="/admin/builders" 
+              className="flex items-center gap-3 px-4 py-3 rounded-lg text-foreground hover:bg-muted/50 font-medium text-sm transition-colors"
+            >
+              <Users className="w-5 h-5 text-muted-foreground" />
+              Builder Profiles
+            </Link>
+
+            <Link 
               href="/admin/inquiries" 
               className="flex items-center gap-3 px-4 py-3 rounded-lg text-foreground hover:bg-muted/50 font-medium text-sm transition-colors"
             >
               <MessageSquare className="w-5 h-5 text-muted-foreground" />
               Inquiries & Leads
+            </Link>
+
+            <Link 
+              href="/admin/brochure-leads" 
+              className="flex items-center gap-3 px-4 py-3 rounded-lg text-foreground hover:bg-muted/50 font-medium text-sm transition-colors"
+            >
+              <TrendingUp className="w-5 h-5 text-muted-foreground" />
+              Brochure Leads
             </Link>
 
             <Link 

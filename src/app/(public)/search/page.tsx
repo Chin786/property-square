@@ -3,6 +3,8 @@ import Link from 'next/link'
 import { MapPin, IndianRupee, Home, Filter, SlidersHorizontal, ChevronDown, ShieldCheck } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import { createClient } from '@/lib/supabase/server'
+import Header from '@/components/layout/header'
+import Footer from '@/components/layout/footer'
 
 export default async function SearchPage({
   searchParams,
@@ -120,26 +122,8 @@ export default async function SearchPage({
 
   return (
     <div className="min-h-screen bg-background flex flex-col">
-      {/* Search Header Navigation */}
-      <header className="border-b border-border bg-card px-6 py-4 sticky top-0 z-40">
-        <div className="max-w-7xl mx-auto flex items-center justify-between">
-          <Link href="/" className="font-serif text-2xl font-bold text-primary">
-            Property Square <span className="text-foreground">Indore</span>
-          </Link>
-          <div className="flex items-center gap-4">
-            <Link href="/login">
-              <Button variant="outline" className="border-primary text-primary hover:bg-primary/5">
-                Sign In
-              </Button>
-            </Link>
-            <Link href="/account/post-property">
-              <Button className="bg-primary text-white hover:bg-primary/90">
-                Post Property
-              </Button>
-            </Link>
-          </div>
-        </div>
-      </header>
+      {/* Header */}
+      <Header />
 
       {/* Main Search Area */}
       <div className="max-w-7xl mx-auto w-full px-6 py-8 flex-1 flex flex-col lg:flex-row gap-8">
@@ -299,6 +283,8 @@ export default async function SearchPage({
           </div>
         </main>
       </div>
+
+      <Footer />
     </div>
   )
 }
